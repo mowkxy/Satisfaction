@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sleek crimson play-diamond mark -->
+    <path
+        android:fillColor="#FF2E5B"
+        android:pathData="M41,33.5C41,30.9 43.9,29.3 46.1,30.7L73.6,48.2C75.6,49.5 75.6,52.5 73.6,53.8L46.1,71.3C43.9,72.7 41,71.1 41,68.5V33.5Z" />
+    <!-- Subtle champagne-gold accent gleam -->
+    <path
+        android:fillColor="#F5C469"
+        android:pathData="M34,42C34,40.3 35.3,39 37,39H38C39.7,39 41,40.3 41,42V60C41,61.7 39.7,63 38,63H37C35.3,63 34,61.7 34,60V42Z" />
+</vector>
